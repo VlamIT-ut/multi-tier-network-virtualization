@@ -136,4 +136,4 @@ Thiết kế và triển khai hạ tầng mạng doanh nghiệp ảo hóa đa t�
 - HA Reverse Proxy failover tự động, VIP `10.10.10.10` duy trì liên tục khi 1 node down
 - MySQL Replication đồng bộ Master → Slave theo thời gian thực
 - Toàn bộ Windows clients xác thực tập trung qua Active Directory + Kerberos
-- PowerShell scripts tự động hóa tạo user, phân quyền và ánh xạ ổ đĩa — giảm thao tác thủ công lặp lại
+- PowerShell scripts tự động hóa tạo user, phân quyền — giảm thao tác thủ công lặp lại
