@@ -1,0 +1,10 @@
+[Interface]
+PrivateKey = <REPLACE_WITH_YOUR_PRIVATE_KEY>
+Address = 10.10.55.2/32
+DNS = 10.10.99.10
+
+[Peer]
+PublicKey = <REPLACE_WITH_YOUR_PUBLIC_KEY>
+AllowedIPs = 10.10.99.0/24, 10.10.55.0/24, 10.10.10.0/24, 10.10.20.0/24, 10.10.30.0/24
+Endpoint = 192.168.100.167:51820
+PersistentKeepalive = 25
